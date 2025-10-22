@@ -1,0 +1,37 @@
+.btn {
+  display: inline-block;
+  border-radius: 25px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.2s ease-out;
+  cursor: pointer;
+}
+
+.blue {
+  border: 2px solid #fdffff;
+  background: #7ce9fc;
+  color: #fff;
+}
+
+.blue:hover {
+  background: #fff;
+  color: #25dafa;
+}
+
+.filter {
+  padding: 6px 14px;
+  font-size: 18px;
+  border-radius: 20px;
+  background: #7ce9fc;
+  font-weight: bold;
+  color: #ffffff;
+  transition: all 0.2s ease-out;
+  border: 2px solid #ffffff;
+}
+
+.filter[aria-pressed="true"] {
+  background-color: #ffffff;
+  color: #7ce9fc;
+  font-weight: bold;
+}

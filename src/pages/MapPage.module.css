@@ -1,0 +1,280 @@
+@font-face {
+    font-family: 'SchoolPeaceOfMindNature';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2508-2@1.0/HakgyoansimJayeonR.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+.mappage-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.sidebar {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background-color: #fefefe;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+}
+
+.map-area {
+  flex: 1;
+  height: 100vh;
+}
+
+/* card */
+.customFancyCard {
+  width: 83%;
+  height: 35%;
+  aspect-ratio: 2/3;
+  background: var(--background, #fff);
+  color: var(--textColor, #202125);
+  border: 1px solid var(--cardBorder, #dbdce0);
+  padding: 25px;
+  box-shadow: 8px 8px 0 var(--cardShadow, rgba(193, 230, 244, 0.894));
+  transition: box-shadow .5s, transform .5s;
+  border-radius: 8px;
+  display: inline-block;
+  position: relative;
+  margin-top: 20px;
+  margin-left: 16px;
+}
+
+.customFancyCard:hover {
+  transform: translate(-2px, -4px);
+  box-shadow: 16px 16px 0 var(--cardShadowHover, rgba(32,33,37,.06));
+}
+
+.customFancyCard:active {
+  transform: translate(-2px, -4px);
+  border: 2px solid var(--cardBorderActive, #1a73e8);
+  box-shadow: 4px 4px 0 var(--cardShadowActive, rgba(32,33,37,.55));
+}
+
+.title {
+  margin-top: 0.5em;
+  margin-left: 0.5em;
+  font-weight: bold;
+  font-family: 'SchoolPeaceOfMindNature', sans-serif;
+  font-size: 28px;
+}
+
+.description {
+  line-height: 1.5em;
+  min-height: 6em;
+  font-size: 15px;
+  font-family: 'SchoolPeaceOfMindNature', sans-serif;
+  margin: 20px -20px;
+  color: #444;
+}
+
+.link {
+  color: var(--linkColor, #1967d2);
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 20px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+
+/* modal */
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.custom-modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.custom-modal-content h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  font-size: 18px;
+  color: gray;
+  cursor: pointer;
+}
+
+.searchContainer {
+  background: linear-gradient(to right, rgb(142, 235, 249), rgb(185, 246, 255));
+  padding: 25px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 0 20px rgba(61, 210, 255, 0.357);
+  box-sizing: border-box; 
+}
+
+
+/* 내부 요소들이 배경 위로  */
+.searchContainer * {
+  position: relative;
+  z-index: 2;
+}
+
+
+.scrollableContent {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+
+
+
+/* 검색 입력창 */
+.search {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  margin-left: -10px;
+}
+
+.search__input {
+  font-family: inherit;
+  font-size: inherit;
+  background-color: #ffffff;
+  border: none;
+  color: #646464;
+  padding: 0.7rem 1rem;
+  border-radius: 30px;
+  flex: 1; 
+  transition: all ease-in-out 0.5s;
+}
+
+.search__input:hover,
+.search__input:focus {
+  box-shadow: 0 0 1em #00000013;
+}
+
+.search__input:focus {
+  outline: none;
+  background-color: #ffffff;
+}
+
+.search__input::placeholder {
+  font-weight: 100;
+  color: #505050;
+}
+
+.search__button {
+  border: none;
+  background-color: transparent;
+  margin-left: -2.5rem;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.search__icon {
+  height: 1.3em;
+  width: 1.3em;
+  fill: #50e2f9;
+}
+
+/* 경로정보 카드 */
+.routeInfoCard {
+  width: 330px;
+  height: 80px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  position: absolute;       
+  bottom: 20px;             
+  left: 20px;               
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 15px;
+  z-index: 10;              
+}
+
+
+.wave {
+  display: none;
+}
+
+.icon-container {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #4777ff48;
+  border-radius: 50%;
+  margin-left: 8px;
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+  color: #124fff;
+}
+
+.message-text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  flex-grow: 1;
+}
+
+.message-text,
+.sub-text {
+  margin: 0;
+  cursor: default;
+}
+
+.message-text {
+  color: #124fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.sub-text {
+  font-size: 14px;
+  color: #555;
+}
+
+
+
+.logoTitle {
+  font-family: 'SchoolPeaceOfMindNature', sans-serif;
+  font-size: 45px;
+  color: white;
+  margin-top: 3px;
+  margin-left: 5px;
+}
+
+.highlight {
+  animation: pulse 2s;
+}
+
+@keyframes pulse {
+  0% { background-color: #ffe7a3; }
+  50% { background-color: #fff; }
+  100% { background-color: #ffe7a3; }
+}

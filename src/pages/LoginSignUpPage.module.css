@@ -1,0 +1,89 @@
+.container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo{
+    position: absolute;
+  top: 100px;
+  font-family: "Noto Sans KR", sans-serif;
+  font-weight: 300; /* 얇은 느낌 */
+  font-size: 50px;
+  letter-spacing: 1px;
+  color: #8c9292;
+  text-align: center;
+  width: 100%;
+}
+
+.card {
+  position: absolute;
+  width: 550px;
+  padding: 50px;
+  background: #fff;
+  border-top: 5px solid #a4ede8;
+  box-shadow: 0 0px 70px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  transition: all 0.5s ease;
+}
+
+.title {
+  color: #a4ede8;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.forgot {
+  padding-top: 12px;
+  font-size: 12px;
+  color: gray;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  color: #000;
+}
+
+.active {
+  opacity: 1;
+  transform: translateX(0);
+  z-index: 2;
+}
+
+.hiddenLeft {
+  opacity: 0;
+  transform: translateX(-120%);
+  z-index: 1;
+}
+
+.hiddenRight {
+  opacity: 0;
+  transform: translateX(120%);
+  z-index: 1;
+}
+
+.switcher {
+  position: absolute;
+  bottom: 80px;
+  text-align: center;
+}
+
+.switcher h3 {
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+

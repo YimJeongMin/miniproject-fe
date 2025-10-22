@@ -1,0 +1,16 @@
+/* StarRating 전체 컨테이너 */
+/* StarRating.module.css */
+.star-rating-container {
+  display: flex;
+  justify-content: center;
+}
+
+.star-icon {
+  cursor: pointer;
+  transition: color 0.2s;
+  margin: 0 2px;
+}
+
+.star-icon.read-only {
+  cursor: default;
+}

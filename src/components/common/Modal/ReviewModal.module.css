@@ -1,0 +1,42 @@
+
+/* ReviewModal.module.css */
+.review-modal-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.review-modal-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.review-modal-container p {
+  color: #555;
+  margin: 15px 0 5px;
+}
+
+.review-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: vertical;
+  margin-top: 10px;
+}
+
+.review-modal-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.review-modal-buttons button {
+  margin-left: 10px;
+}
